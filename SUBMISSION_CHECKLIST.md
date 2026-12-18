@@ -1,0 +1,14 @@
+# OceanAI Submission Checklist - Aryan Sharma
+- [x] Intake interviewer, max 5 questions
+- [x] Groundability guard
+- [x] Declarative agent generator
+- [x] Tool selection registry
+- [x] Generated eval set >=20
+- [x] Hybrid/deterministic judge
+- [x] Targeted optimizer, max 3 iterations
+- [x] Per-iteration logs and scorecards
+- [x] Honest final report
+- [x] Generic runnable chat CLI
+- [x] Two distinct end-to-end demos
+- [x] Unit tests
+- [x] Generation prompts committed

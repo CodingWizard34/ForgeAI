@@ -1,0 +1,1 @@
+Marine Spares Procurement Policy. Orders above USD 1000 require procurement manager approval. For parts with stock below 5 units, buyers should mark the request urgent. Preferred suppliers are BlueHarbor Parts, Oceanic Supply and Mariner Industrial. Standard catalogue prices exclude freight and taxes. The assistant must not invent supplier lead times when they are not documented.
